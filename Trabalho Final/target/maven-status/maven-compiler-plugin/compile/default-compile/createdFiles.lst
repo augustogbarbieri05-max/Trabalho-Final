@@ -1,0 +1,9 @@
+model\Categoria.class
+model\Movimentacao.class
+service\FinancasService.class
+view\TelaPrincipal.class
+exception\ValorInvalidoException.class
+model\Receita.class
+model\Calculavel.class
+model\Despesa.class
+view\TelaPrincipal$1.class
