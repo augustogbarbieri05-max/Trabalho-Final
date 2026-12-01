@@ -10,4 +10,4 @@ Principais funcionalidades: Registrar ganhos (receitas) e gastos (despesas), cri
 Instruções para execução: Baixe ou clone o projeto, abra no NetBeans, clique com o botão direito no projeto e escolha Rodar (Run) para abrir a janela.
 
 
-OBs: Tive que lutar muitos dias para o código rodar e principalmente colocar no GitHub kk.
+Esse trabalho demorou muitas horas para ser criado, eu tinha um esboço muito bom, estou desenvolvendo desde que foi passado, mas tive muita dificuldade em fazer a tela ficar harmônica, e tive que utilizar o auxílio da IA nessa parte principalmente, grande parte das coisas são com base no arquivo principal que utilizamos ao longo do semestre, CadastroPessoa. O arquivo não queria rodar, fiquei muitos dias tentando fazer funcionar, mas tinham muitos erros básicos que acabei acumulando conforme fui fazendo o código, e tive que utilizar um pouco de IA novamente para conseguir concluir.
